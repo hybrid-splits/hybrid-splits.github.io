@@ -3,14 +3,17 @@
 body{margin:0;background:#111;color:#eee;font:17px/1.55 system-ui,sans-serif}
 main{max-width:1100px;margin:auto;padding:32px 20px}
 h1{color:#ff8a00;margin:0 0 4px} .lead{color:#aaa;margin:0 0 32px}
-section{padding:28px 0;border-top:1px solid #2a2a2a}
-.text{max-width:760px} h2{margin:0 0 8px;color:#fff} b{color:#ff8a00;font-weight:600} i{color:#ccc}
+section{display:flex;gap:28px;align-items:flex-start;padding:28px 0;border-top:1px solid #2a2a2a;flex-wrap:wrap}
+.shots{display:flex;gap:14px;flex-wrap:wrap;flex:0 1 auto}
+figure{margin:0;text-align:center} img{width:200px;height:200px;display:block}
+figcaption{font-size:13px;color:#999;margin-top:6px}
+.text{flex:1 1 320px;min-width:280px;max-width:760px} h2{margin:0 0 8px;color:#fff} b{color:#ff8a00;font-weight:600} i{color:#ccc}
 table{border-collapse:collapse;margin:8px 0 12px} td,th{border-bottom:1px solid #2a2a2a;padding:8px 16px 8px 0;text-align:left;vertical-align:top}
 th{color:#aaa;font-weight:500}
 </style></head><body><main><h1>Hybrid Splits</h1>
 <p class="lead">A split timer for hybrid fitness races and training, on the Garmin Venu 3 and Venu 3S.</p>
 
-<section><div class="text"><h2>Buttons during a session</h2>
+<section><div class="shots"><figure><img src="img/race-run.png" alt="A run in a race"><figcaption>A run in a race</figcaption></figure><figure><img src="img/race-station.png" alt="A station"><figcaption>A station</figcaption></figure></div><div class="text"><h2>Buttons during a session</h2>
 <p>The buttons work as in Garmin's own activities:</p>
 <table>
 <tr><th>Button</th><th>Training</th><th>Race</th></tr>
@@ -20,17 +23,17 @@ th{color:#aaa;font-weight:500}
 <p>Taps on the screen don't record laps, so a sweaty touch can't end a segment by mistake.</p>
 </div></section>
 
-<section><div class="text"><h2>Pause (Training only)</h2>
+<section><div class="shots"><figure><img src="img/training-paused.png" alt="Paused"><figcaption>Paused</figcaption></figure><figure><img src="img/training-menu.png" alt="The Training menu"><figcaption>The Training menu</figcaption></figure></div><div class="text"><h2>Pause (Training only)</h2>
 <p>In <b>Training</b>, the top button pauses: paused time counts toward neither the segment nor the total, and the screen shows <i>PAUSED</i> until you resume.</p>
 <p>In a <b>Race</b> there is no pause. The clock at the venue never stops, so neither does the watch: the top button only opens the menu, and the race keeps timing while it is open.</p>
 </div></section>
 
-<section><div class="text"><h2>Undo and ending early</h2>
+<section><div class="shots"><figure><img src="img/race-menu.png" alt="The Race menu"><figcaption>The Race menu</figcaption></figure></div><div class="text"><h2>Undo and ending early</h2>
 <p><b>Undo last lap</b> takes back a wrong press: the previous segment (or course lap) runs on, as if you had never pressed.</p>
 <p><b>End</b> finishes the session early, keeping the current segment's time so far. A session ended early isn't used as a target or in trends, because its times are cut short.</p>
 </div></section>
 
-<section><div class="text"><h2>Training and Race setups</h2>
+<section><div class="shots"><figure><img src="img/start-race.png" alt="Race"><figcaption>Race</figcaption></figure><figure><img src="img/start-training.png" alt="Training"><figcaption>Training</figcaption></figure><figure><img src="img/settings-race.png" alt="Race setup"><figcaption>Race setup</figcaption></figure><figure><img src="img/laps.png" alt="3 laps per run"><figcaption>3 laps per run</figcaption></figure></div><div class="text"><h2>Training and Race setups</h2>
 <p><b>Training</b> and <b>Race</b> each keep their own setup, so switching between them never means re-entering settings.</p>
 <ul>
 <li><b>Workout</b> (Training only): <b>Full</b> (8 runs and 8 stations), <b>1-4</b> or <b>5-8</b> (half the race, keeping the race's names). Half workouts aren't included in Trends.</li>
@@ -41,7 +44,7 @@ th{color:#aaa;font-weight:500}
 </ul>
 </div></section>
 
-<section><div class="text"><h2>After</h2>
+<section><div class="shots"><figure><img src="img/summary.png" alt="Summary"><figcaption>Summary</figcaption></figure><figure><img src="img/history.png" alt="History"><figcaption>History</figcaption></figure><figure><img src="img/trends.png" alt="Trends"><figcaption>Trends</figcaption></figure><figure><img src="img/summary-history.png" alt="A past race"><figcaption>A past race</figcaption></figure><figure><img src="img/compare.png" alt="Compare"><figcaption>Compare</figcaption></figure></div><div class="text"><h2>After</h2>
 <p>The summary shows run, station and transition totals, your best and slowest runs, and your <b>fade</b>: Run 8's time minus Run 1's, which shows how much you slowed down. Positive, in orange, means you slowed (<i>Fade +0:45</i>: Run 8 took 45 s longer than Run 1); negative, in green, means you finished faster. It only appears when the session has both Run 1 and Run 8. The session is saved to History, and the watch also records it as an activity with one lap per segment, heart rate and GPS, which syncs to Garmin Connect.</p>
 </div></section>
 </main></body></html>
